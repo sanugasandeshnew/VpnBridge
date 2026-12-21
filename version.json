@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "4.3.0",
-  "changelog": "• GitHub In-App Auto Updater added\n• Per-device live data usage (DOWN/UP/TOTAL)\n• Pause/Resume & Block/Unblock connected devices\n• New monochrome bridge notification icon\n• Fixed peer radar keep-alive heartbeat (4s ping)",
+  "versionCode": 35,
+  "versionName": "4.3.1",
+  "changelog": "• Added 4-step English Quick Start Tutorial (first launch + About Us → How to Use)\n• Improved in-app update UI\n• Includes all v4.3.0 features & fixes",
   "apkUrl": "https://github.com/sanugasandeshnew/VpnBridge/releases/latest/download/VpnBridge.apk",
   "windowsUrl": "https://github.com/sanugasandeshnew/VpnBridge/releases/latest/download/VpnBridge.exe"
 }
