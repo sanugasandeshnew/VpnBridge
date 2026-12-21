@@ -1,7 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "4.3.1",
-  "changelog": "• Added 4-step English Quick Start Tutorial (first launch + About Us → How to Use)\n• Improved in-app update UI\n• Includes all v4.3.0 features & fixes",
+  "versionCode": 36,
+  "versionName": "4.3.2",
+  "changelog": "• New Interactive Spotlight Tour! Highlights each real button across Share, Receive, Logs & About Us\n• Auto-switches tabs with tooltip bubbles, dashed cyan cutout & 1/5 step progress\n• Replay anytime from About Us → How to Use (Guide)",
   "apkUrl": "https://github.com/sanugasandeshnew/VpnBridge/releases/latest/download/VpnBridge.apk",
   "windowsUrl": "https://github.com/sanugasandeshnew/VpnBridge/releases/latest/download/VpnBridge.exe"
 }
