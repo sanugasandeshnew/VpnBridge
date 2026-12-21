@@ -15,6 +15,9 @@
 [**Download Android APK**](https://github.com/sanugasandeshnew/VpnBridge/releases/latest/download/VpnBridge.apk) · [**Windows Setup**](https://github.com/sanugasandeshnew/VpnBridge/releases/latest/download/VpnBridge-Setup.exe) · [**Windows Portable**](https://github.com/sanugasandeshnew/VpnBridge/releases/latest/download/VpnBridge.exe) · [**Telegram Channel**](https://t.me/VpnBridge_official)
 
 </div>
+<div align="center">
+  <img src="assets/banner.png" alt="VpnBridge Showcase" width="100%" />
+</div>
 
 ---
 
