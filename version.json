@@ -3,5 +3,8 @@
   "versionName": "4.3.2",
   "changelog": "• New Interactive Spotlight Tour! Highlights each real button across Share, Receive, Logs & About Us\n• Auto-switches tabs with tooltip bubbles, dashed cyan cutout & 1/5 step progress\n• Replay anytime from About Us → How to Use (Guide)",
   "apkUrl": "https://github.com/sanugasandeshnew/VpnBridge/releases/latest/download/VpnBridge.apk",
+  "windowsVersionCode": 36,
+  "windowsVersionName": "4.3.2",
+  "windowsChangelog": "• Synced to v4.3.2\n• Independent Windows update channel (no false prompts on Android-only updates)",
   "windowsUrl": "https://github.com/sanugasandeshnew/VpnBridge/releases/latest/download/VpnBridge.exe"
 }
