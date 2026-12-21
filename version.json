@@ -3,9 +3,9 @@
   "versionName": "4.3.5",
   "changelog": "• Polished About Us: light-blue Telegram button (@VpnBridge_official), GitHub button, Email removed\n• 9-Step Interactive Spotlight Tour with individual circular nav icon highlights\n• Added Windows Desktop App download card\n• Added ad-free Support Development (USDT TRC20) card",
   "apkUrl": "https://github.com/sanugasandeshnew/VpnBridge/releases/latest/download/VpnBridge.apk",
-  "windowsVersionCode": 39,
-  "windowsVersionName": "4.3.5",
-  "windowsChangelog": "• Built-in Windows Auto-Updater with live progress bar & auto Setup launcher\n• Official Windows Setup Installer (VpnBridge-Setup.exe) with instant launch\n• Auto-opens as Administrator (--uac-admin) with zero error 740\n• Android APK Download QR, 6-step Spotlight Tour, Telegram/GitHub links & USDT TRC20 Support card",
+  "windowsVersionCode": 40,
+  "windowsVersionName": "4.3.6",
+  "windowsChangelog": "• Added Exit confirmation dialog when closing the app (especially while VPN service is running)\n• Fixed tutorial replaying on every launch — now permanently saved in config.json",
   "windowsUrl": "https://github.com/sanugasandeshnew/VpnBridge/releases/latest/download/VpnBridge.exe",
   "windowsSetupUrl": "https://github.com/sanugasandeshnew/VpnBridge/releases/latest/download/VpnBridge-Setup.exe"
 }
