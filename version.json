@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "4.3.2",
-  "changelog": "• New Interactive Spotlight Tour! Highlights each real button across Share, Receive, Logs & About Us\n• Auto-switches tabs with tooltip bubbles, dashed cyan cutout & 1/5 step progress\n• Replay anytime from About Us → How to Use (Guide)",
+  "versionCode": 38,
+  "versionName": "4.3.4",
+  "changelog": "• Added Bottom Navigation Bar step (2/6) in the Interactive Spotlight Tour\n• Moved Close (✕) button to top-right so it never overlaps Next on any step\n• Fixed tab-switch spotlight targeting across all 6 steps",
   "apkUrl": "https://github.com/sanugasandeshnew/VpnBridge/releases/latest/download/VpnBridge.apk",
   "windowsVersionCode": 36,
   "windowsVersionName": "4.3.2",
