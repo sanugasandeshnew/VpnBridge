@@ -3,9 +3,9 @@
   "versionName": "4.3.5",
   "changelog": "• Polished About Us: light-blue Telegram button (@VpnBridge_official), GitHub button, Email removed\n• 9-Step Interactive Spotlight Tour with individual circular nav icon highlights\n• Added Windows Desktop App download card\n• Added ad-free Support Development (USDT TRC20) card",
   "apkUrl": "https://github.com/sanugasandeshnew/VpnBridge/releases/latest/download/VpnBridge.apk",
-  "windowsVersionCode": 40,
-  "windowsVersionName": "4.3.6",
-  "windowsChangelog": "• Added Exit confirmation dialog when closing the app (especially while VPN service is running)\n• Fixed tutorial replaying on every launch — now permanently saved in config.json",
+  "windowsVersionCode": 41,
+  "windowsVersionName": "4.3.7",
+  "windowsChangelog": "• Added My Profile (custom profile picture & username) to Windows About Us tab\n• Your Windows PC now shows its real photo & name on the Android Host radar!\n• Instant /bye disconnect cleanup when disconnecting or closing",
   "windowsUrl": "https://github.com/sanugasandeshnew/VpnBridge/releases/latest/download/VpnBridge.exe",
   "windowsSetupUrl": "https://github.com/sanugasandeshnew/VpnBridge/releases/latest/download/VpnBridge-Setup.exe"
 }
